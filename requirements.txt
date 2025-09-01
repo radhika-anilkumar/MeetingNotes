@@ -1,0 +1,7 @@
+streamlit
+whisper
+torch
+pydub
+python-dotenv
+langchain
+transformers
