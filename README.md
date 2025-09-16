@@ -32,7 +32,7 @@ meeting-notes-extractor/
 
 Installation
 1. Clone the repo
-git clone https://github.com/lekshmi-c/MeetingNoteExtractor.git
+git clone https://github.com/radhika-anilkumar/RagApplication.git
 cd meeting-notes-extractor
 2. Create virtual environment
 python -m venv .venv
